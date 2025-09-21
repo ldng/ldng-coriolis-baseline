@@ -1,0 +1,44 @@
+{
+  "id": "ldng-coriolis-baseline",
+  "title": "Ldng Coriolis baseline",
+  "version": "2",
+  "compatibility": {
+    "minimum": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "yzecoriolis",
+        "type": "system",
+        "compatibility": {}
+      }
+    ],
+    "recommends": [
+      {
+        "id": "coriolis-kbender-ui",
+        "type": "module"
+      },
+      {
+        "id": "coriolis-kbender-ai-art-pack",
+        "type": "module"
+      },
+      {
+        "id": "token-action-hud-coriolis",
+        "type": "module"
+      },
+      {
+        "id": "coriolis-community-atlas",
+        "type": "module"
+      },
+      {
+        "id": "coriolis-kbender-ships",
+        "type": "module"
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "ldng"
+    }
+  ],
+}
